@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="96" viewBox="0 0 880 96" role="img" aria-label="Section 2: Selected work">
+<rect width="880" height="96" fill="#F3EFE6"/>
+<line x1="24" y1="24" x2="856" y2="24" stroke="#141414" stroke-width="1.5"/>
+<line x1="24" y1="28" x2="856" y2="28" stroke="#141414" stroke-width="0.6"/>
+<text x="24" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="2" fill="#E0024D">§ 02</text>
+<text x="80" y="72" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="34" font-style="italic" fill="#141414">Selected work</text>
+<text x="856" y="68" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" letter-spacing="2" fill="#5C5850">PROJECTS</text>
+</svg>

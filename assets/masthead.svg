@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-label="Hugo Trujillo — Co-founder &amp; COO at CONCORA. Backend, cloud and the systems that hold up in production.">
+<rect width="880" height="420" fill="#F3EFE6"/>
+<rect x="24" y="24" width="832" height="372" fill="none" stroke="#141414" stroke-width="1.5"/>
+<line x1="24" y1="70" x2="856" y2="70" stroke="#141414" stroke-width="1.5"/>
+<line x1="24" y1="74" x2="856" y2="74" stroke="#141414" stroke-width="0.6"/>
+<text x="44" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="2" fill="#141414">VOL. 2026 · Nº 510</text>
+<text x="440.0" y="54" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="2" fill="#141414">MEXICO</text>
+<text x="836" y="54" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="2" fill="#141414">GITHUB EDITION</text>
+<text x="440.0" y="196" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="92" font-style="italic" letter-spacing="-2" fill="#141414">Hugo Trujillo</text>
+<line x1="330.0" y1="224" x2="550.0" y2="224" stroke="#E0024D" stroke-width="3"/>
+<text x="440.0" y="264" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="16" letter-spacing="4" fill="#141414">CO-FOUNDER &amp; COO AT CONCORA</text>
+<text x="440.0" y="296" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="19" font-style="italic" fill="#5C5850">Backend, cloud and the systems that hold up in production.</text>
+<line x1="24" y1="346" x2="856" y2="346" stroke="#141414" stroke-width="0.6"/>
+<text x="44" y="376" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" letter-spacing="1.6" fill="#141414">TYPESCRIPT · NODE.JS · GO · AWS</text>
+<text x="440.0" y="376" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" letter-spacing="1.6" fill="#E0024D">●</text>
+<text x="836" y="376" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" letter-spacing="1.6" fill="#141414">10+ HACKATHONS · MX · US · FI</text>
+</svg>
